@@ -1,0 +1,8 @@
+version: '3.8'
+
+services:
+  calculator:
+    image: calc
+    container_name: calc
+    stdin_open: true
+    tty: true

@@ -1,0 +1,7 @@
+[project]
+name = "calculator"
+version = "0.1.0"
+description = "recursive calculator for python"
+requires-python = ">=3.12"
+dependencies = [
+]
